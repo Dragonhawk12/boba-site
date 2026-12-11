@@ -1,0 +1,9 @@
+img {
+    width: 400px;
+}
+body {
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background:AliceBlue;
+    color:rgb(0, 0, 0);
+}
